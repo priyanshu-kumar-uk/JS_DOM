@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <main class="h-[100vh] bg-black flex items-center justify-center">
+      <div
+        class="con px-2 py-2 h-[500px] w-[400px] rounded-2xl bg-white flex flex-col gap-[50px] items-center"
+      >
+        <div class="data flex items-center justify-between gap-[80px]">
+          <p class="time text-xl ">Time = <b> 0 </b></p>
+          <p class=" score  text-xl ">Score = <b> 0 </b></p>
+        </div>
+        <div class="box h-[80%] w-[100%] bg-gray-300 relative px-2 py-2">
+          <div
+            class="point h-[30px] w-[30px] bg-red-800 rounded-full absolute"
+          ></div>
+        </div>
+        <button
+          class="px-[10px] py-[6px] bg-blue-800 text-white font-extrabold"
+        >
+          START
+        </button>
+      </div>
+    </main>
+   
+    <script src="script.js"></script>
+  </body>
+</html>
